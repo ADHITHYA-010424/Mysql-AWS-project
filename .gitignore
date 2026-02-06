@@ -1,8 +1,0 @@
-# Node.js
-node_modules/
-.env
-npm-debug.log*
-.DS_Store
-.vscode/
-# Optional: keep lockfile tracked
-# package-lock.json
